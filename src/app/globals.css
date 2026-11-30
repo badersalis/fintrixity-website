@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* Design tokens (docs/design/visual-direction.md) exposed to Tailwind utilities and to the fixture colours. */
+@theme {
+  --color-bg: #07070a;
+  --color-surface: #121216;
+  --color-raised: #1a1a1f;
+  --color-ink: #f5f5f4;
+  --color-muted: #a1a1aa;
+  --color-subtle: #8b8b94;
+  --color-ember: #ff5a1f;
+  --color-flame: #ff7a2f;
+  --color-amber: #ffb347;
+  --color-core: #fff4e6;
+  --color-pos: #34d399;
+  --color-neg: #f87171;
+  --radius-card: 16px;
+  --radius-frame: 24px;
+}
+
+@import "../styles/site.css";

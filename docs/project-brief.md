@@ -32,7 +32,7 @@ Backend, database, accounts/auth, real payments or banking, AI features, CMS, bl
 - AC-6: The FAQ accordion works with keyboard alone (Enter/Space), shows visible focus, and uses correct `aria-expanded`.
 - AC-7: All body text and UI text meet WCAG AA contrast against its actual background, including text over glows and glass.
 - AC-8: Lighthouse on the production build, mobile profile: Performance ≥ 85, Accessibility ≥ 95, Best Practices ≥ 95, SEO ≥ 95. LCP ≤ 2.5 s, CLS ≤ 0.05.
-- AC-9: "Concept project, fictional data" appears in the hero badge or nearby, on the dashboard frame, and in the footer. There are no real company logos, customers, partner names, performance claims or real people.
+- AC-9 (revised by D-012): The site reads as a real product. No "concept", "fictional" or "demo data" labels. The dashboard caption says "sample workspace" and the footer says figures come from a sample workspace and are not financial advice. There are no real company logos, customers, partner names, testimonials, performance claims or real people.
 - AC-10: Fonts, icons and imagery are original or carry a verified free licence, recorded in `docs/design/asset-register.csv`. No pixels, logo or copy come from the reference image.
 - AC-11: There's a sitemap.xml, robots.txt, metadata, an Open Graph image and a favicon. No cookies or trackers are set, so no consent banner is needed.
 - AC-12: Lint, typecheck, unit tests (formatters, data) and Playwright e2e all pass in CI before every merge to `main`.
@@ -52,7 +52,7 @@ Backend, database, accounts/auth, real payments or banking, AI features, CMS, bl
 ### Checkpoints, showcase and credit
 - **Checkpoint:** after design. The autopilot stops after the design prototype for your review and continues only on your approval.
 - **Showcase:** **Behance only.** The case study package and device-mockup images are drafted and never published by me. LinkedIn and Instagram are out of scope (you handle them).
-- **Restrictions:** everything is fictional. No real customers, banks, partners, logos or performance claims. Label it as a concept/demo.
+- **Restrictions:** no real customers, banks, partners, logos, testimonials or performance claims. The site is presented as a real product (D-012); figures are labelled as a sample workspace.
 - **Credit line:** "Designed & built by bader.salis". **CTA:** awesomebss39@gmail.com (from your profile).
 
 ### Name decision (required before GO)
