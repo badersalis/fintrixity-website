@@ -225,12 +225,11 @@ footer{padding:64px 0 40px;border-top:1px solid var(--line);margin-top:clamp(96p
 .ft nav a:hover{color:var(--text)}
 .disc{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
 .disc a{color:var(--text);text-decoration-color:var(--ember);text-underline-offset:4px}
-dialog{border:1px solid var(--line2);border-radius:24px;background:var(--surface);color:var(--text);padding:32px;max-width:min(460px,calc(100vw - 32px));box-shadow:0 40px 120px -20px rgba(0,0,0,.9),0 0 80px -20px rgba(255,90,31,.4)}
+dialog{margin:auto;border:1px solid var(--line2);border-radius:24px;background:var(--surface);color:var(--text);padding:32px;max-width:min(460px,calc(100vw - 32px));box-shadow:0 40px 120px -20px rgba(0,0,0,.9),0 0 80px -20px rgba(255,90,31,.4)}
 dialog::backdrop{background:rgba(4,4,6,.7);backdrop-filter:blur(6px)}
 dialog h2{font:600 26px/1.15 var(--sans);letter-spacing:-.02em;margin:16px 0 10px}
 dialog p{color:var(--muted);margin:0 0 20px}
-dialog .mail{font:14px var(--mono);color:var(--amber);display:block;margin:-8px 0 24px;overflow-wrap:anywhere}
-dialog .ctas .btn{flex:1}
+dialog .ctas .btn{flex:1 1 160px;white-space:nowrap}
 .x{position:absolute;right:14px;top:14px;width:40px;height:40px;border-radius:50%;background:none;border:1px solid var(--line2);color:var(--text);cursor:pointer;font-size:18px}
 /* reveal */
 .js .rv{opacity:0;transform:translateY(24px);transition:opacity .6s var(--ease),transform .6s var(--ease);transition-delay:var(--rd,0s)}

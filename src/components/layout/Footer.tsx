@@ -15,7 +15,7 @@ export function Footer() {
           </nav>
         </div>
         <div className="disc">
-          <span>FINTRIXITY is a fictional concept. All companies, figures and prices are demo data. No real financial services.</span>
+          <span>© 2026 FINTRIXITY · Figures shown come from a sample workspace. Not financial advice.</span>
           <span>
             Designed &amp; built by <a href={BEHANCE_URL}>bader.salis</a>
           </span>

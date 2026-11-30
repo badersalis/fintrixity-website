@@ -22,12 +22,12 @@ test.describe("FINTRIXITY landing page", () => {
     expect(foreign).toEqual([]);
   });
 
-  test("labels the concept and its demo data (AC-9)", async ({ page }) => {
+  test("reads as a product, with the sample workspace and advice disclaimer kept (AC-9 rev. D-012)", async ({ page }) => {
     await page.goto(HOME);
-    await expect(page.getByText("Concept project · fictional data")).toBeVisible();
-    await expect(page.getByText("Demo data · fictional company")).toBeVisible();
-    await expect(page.getByText("Fictional pricing for a concept project", { exact: false })).toBeAttached();
-    await expect(page.getByText("FINTRIXITY is a fictional concept", { exact: false })).toBeAttached();
+    await expect(page.getByText("Interactive preview · sample workspace")).toBeVisible();
+    await expect(page.getByText("Figures shown come from a sample workspace", { exact: false })).toBeAttached();
+    await expect(page.locator("footer").getByText("Not financial advice", { exact: false })).toBeAttached();
+    await expect(page.locator("body")).not.toContainText(/fictional|concept project|demo data/i);
   });
 
   for (const width of [360, 768, 1024, 1440, 1920]) {
@@ -83,9 +83,9 @@ test.describe("FINTRIXITY landing page", () => {
 
   test("FAQ accordion works with the keyboard (AC-6)", async ({ page }) => {
     await page.goto(`${HOME}?capture=1`);
-    const first = page.getByRole("button", { name: "Is FINTRIXITY a real product?" });
+    const first = page.getByRole("button", { name: "Can FINTRIXITY move money from my accounts?" });
     await expect(first).toHaveAttribute("aria-expanded", "true");
-    await expect(page.getByText("design and front-end concept by bader.salis")).toBeVisible();
+    await expect(page.getByText("it can never initiate a payment or transfer", { exact: false })).toBeVisible();
     const q = page.getByRole("button", { name: "How is runway calculated?" });
     await q.focus();
     await page.keyboard.press("Enter");
@@ -103,12 +103,12 @@ test.describe("FINTRIXITY landing page", () => {
     await expect(page.getByRole("img", { name: /last 3 months/ })).toBeAttached();
   });
 
-  test("get started opens the concept dialog, Escape closes it (US-6)", async ({ page }) => {
+  test("get started opens the early-access dialog, Escape closes it (US-6)", async ({ page }) => {
     await page.goto(`${HOME}?capture=1`);
     await page.locator("#get-started").getByRole("button", { name: /Get started/ }).click();
-    const dlg = page.getByRole("dialog", { name: "FINTRIXITY is a design concept." });
+    const dlg = page.getByRole("dialog", { name: "Let’s set up your workspace." });
     await expect(dlg).toBeVisible();
-    await expect(dlg.getByRole("link", { name: "Hire the designer" })).toHaveAttribute("href", /^mailto:/);
+    await expect(dlg.getByRole("link", { name: "Request access" })).toHaveAttribute("href", /^mailto:/);
     await page.keyboard.press("Escape");
     await expect(dlg).toBeHidden();
   });

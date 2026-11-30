@@ -31,7 +31,6 @@ export function Nav() {
             ))}
           </ul>
         </nav>
-        <span className="tag">Concept</span>
         <a className="btn btn-p" href="#get-started">Get started</a>
       </div>
     </header>

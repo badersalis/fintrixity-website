@@ -60,7 +60,7 @@ export function Pricing() {
             );
           })}
         </div>
-        <p className="pnote"><span>Fictional pricing for a concept project. Prices in USD.</span><span>Several entities? A custom plan would fit.</span></p>
+        <p className="pnote"><span>Prices in USD, excluding tax.</span><span>Several entities? Talk to us about a custom plan.</span></p>
       </div>
     </section>
   );

@@ -72,12 +72,12 @@ export const plans: Plan[] = [
 export const YEARLY_DISCOUNT = 0.2;
 
 export const faqs: [string, string][] = [
-  ["Is FINTRIXITY a real product?", "No. FINTRIXITY is a design and front-end concept by bader.salis. It does not connect to banks, move money or store data, and every company, figure and price on this page is fictional."],
-  ["How is runway calculated?", "Runway is your total cash balance across currencies divided by the latest month’s net burn (outflow minus inflow). In the demo that is about 14.9 months."],
-  ["Which currencies are supported?", "The concept consolidates USD, EUR and GBP into one balance using fixed demo exchange rates, shown next to each account."],
-  ["Is there a free plan or trial?", "Starter is free. Growth and Scale would include a 14-day trial with no card required."],
-  ["Can I switch between monthly and yearly billing?", "Yes. Yearly billing is 20% cheaper, and you could switch at the end of any billing period."],
-  ["How would my financial data be protected?", "The concept is designed around read-only connections, so FINTRIXITY could never move money. Access is per seat with roles for owners, finance and viewers."],
+  ["Can FINTRIXITY move money from my accounts?", "No. FINTRIXITY connects with read-only access. It reads balances and transactions to build your view of cash, burn and runway, and it can never initiate a payment or transfer."],
+  ["How is runway calculated?", "Runway is your total cash balance across currencies divided by the latest month’s net burn (outflow minus inflow). In the sample workspace above, that’s about 14.9 months."],
+  ["Which currencies are supported?", "FINTRIXITY consolidates USD, EUR and GBP into one balance, with the exchange rate shown next to each account."],
+  ["Is there a free plan or trial?", "Starter is free. Growth and Scale include a 14-day trial with no card required."],
+  ["Can I switch between monthly and yearly billing?", "Yes. Yearly billing is 20% cheaper, and you can switch at the end of any billing period."],
+  ["How is my financial data protected?", "Connections are read-only, and access is per seat with roles for owners, finance and viewers, so each person sees only what they need."],
   ["Does FINTRIXITY give investment advice?", "No. Insights describe where your cash sits and how it is allocated. They are not financial advice."],
 ];
 

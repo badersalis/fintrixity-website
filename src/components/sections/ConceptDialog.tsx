@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { BEHANCE_URL, CONTACT_EMAIL } from "@/data/fixture";
+import { CONTACT_EMAIL } from "@/data/fixture";
 
 /** Opened by any element with [data-open]. Native <dialog>: focus trap, Esc to close, focus returns to the opener. */
 export function ConceptDialog() {
@@ -20,13 +20,12 @@ export function ConceptDialog() {
   return (
     <dialog id="dlg" ref={ref} aria-labelledby="dh">
       <button className="x" type="button" aria-label="Close" data-close>×</button>
-      <span className="badge glass"><i />Concept project</span>
-      <h2 id="dh">FINTRIXITY is a design concept.</h2>
-      <p>There’s no live product behind this page. It was designed and built by bader.salis to show product design and front-end craft. Want something like it for your company?</p>
-      <span className="mail">{CONTACT_EMAIL}</span>
+      <span className="badge glass"><i />Early access</span>
+      <h2 id="dh">Let’s set up your workspace.</h2>
+      <p>FINTRIXITY is onboarding teams one at a time. Tell us about your company, the accounts you run and how you track cash today, and we’ll take it from there.</p>
       <div className="ctas">
-        <a className="btn btn-p" href={`mailto:${CONTACT_EMAIL}?subject=Project%20enquiry`}>Hire the designer</a>
-        <a className="btn btn-g" href={BEHANCE_URL}>Behance</a>
+        <a className="btn btn-p" href={`mailto:${CONTACT_EMAIL}?subject=FINTRIXITY%20early%20access`}>Request access</a>
+        <button className="btn btn-g" type="button" data-close>Not now</button>
       </div>
     </dialog>
   );

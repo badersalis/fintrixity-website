@@ -24,7 +24,7 @@ export function DashboardPreview() {
   return (
     <section className="wrap dash-sec" id="dashboard" aria-label="Dashboard preview">
       <p className="dash-cap">
-        <span className="demo">Demo data · fictional company</span>
+        <span className="demo">Interactive preview · sample workspace</span>
         <span>Hover the chart · switch the period</span>
       </p>
       <div className="frame" id="frame">
@@ -95,7 +95,7 @@ export function DashboardPreview() {
                 </ul>
               </div>
               <div className="card">
-                <div className="ch"><h3>Accounts</h3><span className="meta">Demo FX rates</span></div>
+                <div className="ch"><h3>Accounts</h3><span className="meta">Converted to USD</span></div>
                 <div className="acc-l">
                   {accounts.map((a) => (
                     <div key={a.currency}><span>{a.currency} · {a.name}</span><span className="num">{currencySymbol[a.currency]}{a.balance.toLocaleString("en-US")}</span></div>

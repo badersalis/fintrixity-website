@@ -1,5 +1,4 @@
 import { ArrowRight } from "lucide-react";
-import { BEHANCE_URL } from "@/data/fixture";
 
 export function GetStarted() {
   return (
@@ -11,7 +10,7 @@ export function GetStarted() {
           <button className="btn btn-p" type="button" data-open>
             Get started <ArrowRight strokeWidth={1.6} />
           </button>
-          <a className="btn btn-g" href={BEHANCE_URL}>See the case study</a>
+          <a className="btn btn-g" href="#dashboard">Explore the dashboard</a>
         </div>
       </div>
     </section>

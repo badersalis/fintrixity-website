@@ -6,7 +6,7 @@ export function Hero() {
       <div className="copy">
         <span className="badge glass">
           <i />
-          Concept project · fictional data
+          Cash-flow analytics for growing companies
         </span>
         <h1 id="h1">
           <span className="l">
