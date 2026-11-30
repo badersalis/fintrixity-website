@@ -1,0 +1,15 @@
+# Reference files are internal inspiration only (third-party work). Never commit or publish them.
+docs/design/inspiration/*
+!docs/design/inspiration/.gitkeep
+node_modules/
+.next/
+out/
+coverage/
+test-results/
+playwright-report/
+.lighthouseci/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+!.env.example
+.DS_Store

@@ -1,0 +1,40 @@
+# Pipeline Status: FINTRIXITY
+
+Maintained by `project-autopilot`. Resume any time with "resume autopilot".
+
+## Links
+- Design prototype (private artifact): https://claude.ai/artifact/9Vm7ZoUgPTPDfJFmfQv8Hp
+- Repository: https://github.com/badersalis/fintrixity-website (to be created)
+- Live site (GitHub Pages): https://badersalis.github.io/fintrixity-website/ (to be created)
+- Supabase project: n/a (D-001)
+- Deliverables: docs/deliverables/README.md
+- Showcase drafts: docs/content/ (Behance only)
+
+## GO
+- Approved on: 2026-11-30 (D-006, "Go B") · Scope: Launch Brief in docs/project-brief.md · Checkpoints: **after design**
+
+## Pre-flight
+| Date | GitHub | Figma | Supabase | Ollama | Node |
+|---|---|---|---|---|---|
+| 2026-11-30 (1st) | ✅ new GH_TOKEN saved (restart needed; fine-grained permissions unverified) | n/a (D-002) | n/a (D-001) | n/a (no AI) | ✅ 24.11.1 |
+| 2026-11-30 (re-run) | ❌ → ✅ new token set as user GH_TOKEN + gh keyring; logs in as badersalis (permissions checked at phase 5) | n/a (D-002) | n/a (D-001) | n/a (no AI) | ✅ 24.11.1 |
+
+## Phases
+| # | Phase | Status | Evidence | Updated |
+|---|---|---|---|---|
+| 0 | Intake + GO | done | Launch Brief v1; D-005 keep name; GO D-006 | 2026-11-30 |
+| 1 | Requirements | done | docs/requirements.md (7 stories, NFRs, traceability to AC-1–12); docs/competitor-analysis.md | 2026-11-30 |
+| 2 | Design direction | done | design/visual-direction.md (tokens, contrast computed, originality table); inspiration board triaged; brand/logo-mark.svg; design/asset-register.csv | 2026-11-30 |
+| 3 | UX + coded design prototype (no Figma, D-002) → **checkpoint** | done (approved, D-009) | design/prototype.md (artifact https://claude.ai/artifact/9Vm7ZoUgPTPDfJFmfQv8Hp, design QA ✅); ux-spec.md; motion-spec.md; comps/*.png | 2026-11-30 |
+| 4 | Architecture | done | architecture/system-overview.md; security/threat-model.md (no high/critical); D-010 | 2026-11-30 |
+| 5 | Repo (no backend) | in-progress | | 2026-11-30 |
+| 6 | Build | pending | | |
+| 7 | QA + security + production readiness | pending | | |
+| 8 | Deploy | pending | | |
+| 9 | Deliverables | pending | | |
+| 10 | Showcase (Behance only) | pending | | |
+| 11 | Retrospective | pending | | |
+
+## Blockers & decisions needed
+- Design approved 2026-11-30 (D-009).
+- Rotate the GitHub token at some point (it was shared in chat). Its permissions are verified at phase 5.

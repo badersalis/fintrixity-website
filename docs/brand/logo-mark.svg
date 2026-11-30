@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="FINTRIXITY mark">
+  <defs>
+    <linearGradient id="fx-slit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF4E6"/><stop offset=".38" stop-color="#FFB347"/><stop offset="1" stop-color="#FF5A1F"/>
+    </linearGradient>
+    <mask id="fx-cut"><rect width="24" height="24" fill="#fff"/><rect x="9.6" y="0" width="4.8" height="24" fill="#000"/></mask>
+  </defs>
+  <circle cx="12" cy="12" r="7.6" fill="none" stroke="#F5F5F4" stroke-width="3.2" mask="url(#fx-cut)"/>
+  <rect x="10.8" y="1" width="2.4" height="22" rx="1.2" fill="url(#fx-slit)"/>
+</svg>

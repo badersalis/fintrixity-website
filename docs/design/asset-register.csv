@@ -1,0 +1,8 @@
+asset_name,asset_type,slot,search_query,source_library,source_url,creator,license,license_url,commercial_use,modification_allowed,attribution_required,attribution_text,date_checked,status,notes
+Geist,font,UI + display,,Google Fonts,https://fonts.google.com/specimen/Geist,Vercel,SIL OFL 1.1,https://openfontlicense.org,yes,yes,no,,2026-11-30,approved,Self-host in build (next/font or @fontsource)
+Geist Mono,font,numbers + code,,Google Fonts,https://fonts.google.com/specimen/Geist+Mono,Vercel,SIL OFL 1.1,https://openfontlicense.org,yes,yes,no,,2026-11-30,approved,tabular numbers
+Instrument Serif Italic,font,accent word,,Google Fonts,https://fonts.google.com/specimen/Instrument+Serif,Instrument,SIL OFL 1.1,https://openfontlicense.org,yes,yes,no,,2026-11-30,approved,one accent word per heading max
+Lucide icons,icons,UI icons,,Lucide,https://lucide.dev,Lucide contributors,ISC,https://lucide.dev/license,yes,yes,no (keep licence notice in repo),,2026-11-30,approved,Prototype loads UMD from unpkg; build uses lucide-react
+FINTRIXITY mark + wordmark,logo,brand,,original,docs/brand/logo-mark.svg,bader.salis (with Claude),owned,,yes,yes,no,,2026-11-30,approved,Original; no ref-01 geometry
+The Core effect (WebGL shader),code/visual,hero,,original,docs/design/prototype/index.html,bader.salis (with Claude),owned,,yes,yes,no,,2026-11-30,approved,Original shader
+ref-01 reference image,reference,inspiration only,,third-party,docs/design/inspiration/ (git-ignored),third-party designer,all rights reserved,,no,no,n/a,,2026-11-30,internal-only,Never copied/committed/published (D-004)
