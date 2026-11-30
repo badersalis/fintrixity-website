@@ -18,11 +18,11 @@ export function Hero() {
             </span>
           </span>
         </h1>
-        <p className="lede rv" style={{ "--rd": ".35s" } as React.CSSProperties}>
+        <p className="lede">
           FINTRIXITY turns your accounts, cards and invoices into one live view of cash, burn and runway, so you can make the next
           decision before month-end.
         </p>
-        <div className="ctas rv" style={{ "--rd": ".5s" } as React.CSSProperties}>
+        <div className="ctas hero-in" style={{ "--rd": ".2s" } as React.CSSProperties}>
           <a className="btn btn-p" href="#get-started">
             Get started <ArrowRight strokeWidth={1.6} />
           </a>

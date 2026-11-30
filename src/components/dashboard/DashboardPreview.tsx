@@ -48,7 +48,7 @@ export function DashboardPreview() {
               <span className="av" aria-hidden="true">MO</span>
             </div>
 
-            <div className="kpis">
+            <div className="kpis" role="region" aria-label="Key figures" tabIndex={0}>
               {cards.map(({ Icon, ...c }) => (
                 <div key={c.label} className={`card kpi${c.hot ? " hot" : ""}`}>
                   <div className="lab"><Icon {...ic} />{c.label}</div>
